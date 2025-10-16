@@ -1,0 +1,131 @@
+:root {
+    --color-primary: #4CAF50;     /* Verde principal (botão, sucesso) */
+    --color-primary-hover: #45a049; /* Verde mais escuro para hover */
+    --color-danger: #F44336;      /* Vermelho (negativa) */
+    --color-background: #f3f3f3;  /* Fundo da página */
+    --color-container-bg: #fff;   /* Fundo do container */
+    --color-footer-bg: #00FFFFFF;      /* Fundo do rodapé */
+    --color-text-light: white;    /* Texto claro (footer) */
+    --color-border: #ccc;         /* Borda de inputs */
+}
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: var(--color-background);
+    margin: 0;
+    
+    /* Regras CHAVE para fixar o footer no rodapé e centralizar o conteúdo: */
+    min-height: 100vh; /* Ocupa 100% da altura da tela */
+    display: flex; /* Habilita o Flexbox */
+    flex-direction: column; /* Organiza os filhos verticalmente */
+    overflow: hidden; 
+
+      background-image: url('img/BOALI&MELL[1].png');
+      background-size: cover; 
+      background-position: center center;
+      background-repeat: no-repeat; 
+      background-attachment: fixed;
+}
+
+
+body > .container {
+    align-self: center; 
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.container {
+    background: var(--color-container-bg);
+    padding: 30px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+    width: 320px; 
+}
+
+label {
+    display: block; 
+    margin-top: 15px;
+    font-weight: 600;
+    color: #555;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--color-border);
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 4px;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+button:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.resultado {
+    margin-top: 25px; 
+    padding-top: 15px;
+    border-top: 1px solid #eee; 
+    font-weight: 600;
+}
+
+.resultado h2 {
+    margin-top: 0;
+    font-size: 1.3em;
+}
+
+
+.cliente-sim {
+    color: var(--color-primary);
+}
+.cliente-nao {
+    color: var(--color-danger);
+}
+
+
+
+footer {
+    /* Garante que o footer seja empurrado para o final pelo 'margin-top: auto' do body */
+    background-color: rgba(255, 255, 255, 0.555);/*var(--color-footer-bg); */
+    color: var(--color-text-light); 
+    padding: 15px 0; 
+    text-align: center;
+    width: 100%; 
+    flex-shrink: 0; 
+    margin-top: auto;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: #333333ad;
+}
+
+footer a {
+    color: #333333ad; /*var(--color-primary); */
+    text-decoration: none; 
+    margin: 0 8px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--color-text-light);
+    text-decoration: underline;
+}
